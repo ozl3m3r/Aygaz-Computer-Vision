@@ -166,3 +166,6 @@ The results should be interpreted in light of the following limitations:
 Potential next steps include more representative dataset sampling, photometric augmentation, augmentation ablation experiments, a lower-parameter architecture using GlobalAveragePooling2D, transfer learning, repeated runs or cross-validation, broader robustness tests, and Grad-CAM visualizations.
 
 These are proposed future experiments; their effectiveness has not been established by the current notebook.
+
+
+Kaggle: https://www.kaggle.com/code/ozl3m3r/computer-vision
